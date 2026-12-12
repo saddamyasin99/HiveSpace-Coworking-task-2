@@ -79,7 +79,7 @@ The VLAN configuration was verified using the following Cisco IOS commands:
 ```bash
 show vlan brief
 show interfaces switchport
-show running-config
+
 ```
 
 These commands help verify:

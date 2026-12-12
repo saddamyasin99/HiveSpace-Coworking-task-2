@@ -21,11 +21,13 @@ Each group of PCs is assigned to a separate VLAN.
 
 The following VLANs are configured on the switch:
 
-| VLAN ID | VLAN Name | Assigned PCs |
-|---|---|---|
-| 10 | Front-Desk | PC0, PC1 |
-| 20 | Staff | PC2, PC3 |
-| 30 | Coworking | PC4, PC5 |
+PC Name	IP Address	VLAN
+PC0	192.168.10.10	10 – Fronk-Desk
+PC1	192.168.10.20	10 – Fronk-Desk
+PC2	192.168.20.10	20 – Staff
+PC3	192.168.20.20	20 – Staff
+PC4	192.168.30.10	30 – Coworking
+PC5	192.168.30.20	30 – Coworking
 
 ## 4. IP Addressing Table
 

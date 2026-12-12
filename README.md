@@ -24,7 +24,6 @@ Each group of PCs is connected to the switch and assigned to a separate VLAN.
 The following VLANs have been configured on the Cisco switch:
 
 | VLAN ID | VLAN Name | Assigned PCs |
-|---|---|---|
 | 10 | Fronk-Desk | PC0, PC1 |
 | 20 | Staff | PC2, PC3 |
 | 30 | Coworking | PC4, PC5 |
@@ -33,8 +32,7 @@ The following VLANs have been configured on the Cisco switch:
 
 The following table shows the IP addressing information for all six PCs.
 
-| PC Name | IP Address | Subnet Mask | VLAN |
-|---|---|---|---|---|
+| PC Name | IP Address| Subnet Mask  | VLAN |
 | PC0 | 192.168.10.10 | 255.255.255.0 |  10 |
 | PC1 | 192.168.10.20 | 255.255.255.0 |  10 |
 | PC2 | 192.168.20.10 | 255.255.255.0 |  20 |

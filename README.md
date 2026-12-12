@@ -2,26 +2,35 @@
 
 ## 1. Project Overview
 
-This project demonstrates VLAN (Virtual Local Area Network) configuration using Cisco Packet Tracer.
+This project demonstrates the configuration of Virtual Local Area Networks (VLANs) using Cisco Packet Tracer.
 
-The network consists of one Cisco 2960 switch, one Cisco 1941 router, and six PCs. The network is divided into three separate VLANs to organize devices into different groups.
+The network consists of one Cisco 2960 switch, one Cisco 1941 router, and six PCs. The network is divided into three separate VLANs to organize devices into different departments or groups.
 
-The main purpose of this project is to configure VLANs, assign switch ports, and implement network segmentation.
+The main objectives of this project are:
+
+- To create and configure VLANs.
+- To assign switch ports to different VLANs.
+- To configure IP addressing for all PCs.
+- To assign default gateways to each VLAN.
+- To implement network segmentation.
+- To understand basic switching and routing concepts.
 
 ## 2. Network Topology
 
-The network includes the following devices:
+The network topology includes the following devices:
 
 - 1 Cisco 2960 Switch
 - 1 Cisco 1941 Router
-- 6 PCs (PC0 to PC5)
-- 3 VLANs
+- 6 PCs (PC0, PC1, PC2, PC3, PC4, PC5)
+- 3 VLANs (VLAN 10, VLAN 20, VLAN 30)
 
-Each group of PCs is connected to the switch and assigned to a separate VLAN.
+All six PCs are connected to the Cisco switch. Each pair of PCs belongs to a separate VLAN.
+
+
 
 ## 3. VLAN Configuration
 
-The following VLANs are configured on the Cisco switch:
+Three VLANs have been configured on the Cisco 2960 switch.
 
 | VLAN ID | VLAN Name | Assigned PCs |
 |---|---|---|
@@ -29,12 +38,14 @@ The following VLANs are configured on the Cisco switch:
 | 20 | Staff | PC2, PC3 |
 | 30 | Coworking | PC4, PC5 |
 
+Each VLAN represents a separate network group.
+
 ## 4. IP Addressing Table
 
-The following table shows the IP addressing information for all six PCs.
+The following table shows the IP addresses, subnet masks, and default gateways assigned to all six PCs.
 
 | PC Name | IP Address | Subnet Mask | Default Gateway | VLAN |
-|---|---|---|---|
+|---|---|---|---|---|
 | PC0 | 192.168.10.10 | 255.255.255.0 | 192.168.10.1 | VLAN 10 |
 | PC1 | 192.168.10.20 | 255.255.255.0 | 192.168.10.1 | VLAN 10 |
 | PC2 | 192.168.20.10 | 255.255.255.0 | 192.168.20.1 | VLAN 20 |
@@ -44,7 +55,7 @@ The following table shows the IP addressing information for all six PCs.
 
 ## 5. Switch Port Assignment
 
-The switch ports are assigned to the VLANs as follows:
+The switch ports have been assigned to their respective VLANs.
 
 | Switch Port | VLAN ID | VLAN Name |
 |---|---|---|
@@ -54,6 +65,8 @@ The switch ports are assigned to the VLANs as follows:
 | Fa0/4 | 20 | Staff |
 | Fa0/5 | 30 | Coworking |
 | Fa0/6 | 30 | Coworking |
+
+
 
 ## 6. Network Segmentation
 
@@ -69,8 +82,14 @@ show interfaces status
 show running-config
 ```
 
-The `show vlan brief` command confirms that VLANs 10, 20, and 30 are active and that the switch ports are assigned to their respective VLANs.
+These commands help verify:
+
+- VLAN creation and status.
+- Switch port assignments.
+- Current switch configuration.
 
 ## 8. Conclusion
 
-This project demonstrates VLAN configuration and network segmentation using Cisco Packet Tracer. Three separate groups have been created to organize network devices and improve network management.
+This project demonstrates VLAN configuration, IP addressing, switch port assignment, and network segmentation using Cisco Packet Tracer.
+
+Three separate VLANs have been created to organize network devices into different groups. This configuration provides a foundation for further networking tasks, including inter-VLAN routing and network communication.

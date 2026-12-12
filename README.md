@@ -21,7 +21,7 @@ Each group of PCs is connected to the switch and assigned to a separate VLAN.
 
 ## 3. VLAN Configuration
 
-The following VLANs have been configured on the Cisco switch:
+The following VLANs are configured on the Cisco switch:
 
 | VLAN ID | VLAN Name | Assigned PCs |
 |---|---|---|
@@ -33,14 +33,14 @@ The following VLANs have been configured on the Cisco switch:
 
 The following table shows the IP addressing information for all six PCs.
 
-| PC Name | IP Address| Subnet Mask  | VLAN |
-|---|---|---|
-| PC0 | 192.168.10.10 | 255.255.255.0 |  10 |
-| PC1 | 192.168.10.20 | 255.255.255.0 |  10 |
-| PC2 | 192.168.20.10 | 255.255.255.0 |  20 |
-| PC3 | 192.168.20.20 | 255.255.255.0 |  20 |
-| PC4 | 192.168.30.10 | 255.255.255.0 |  30 |
-| PC5 | 192.168.30.20 | 255.255.255.0 |  30 |
+| PC Name | IP Address | Subnet Mask | VLAN |
+|---|---|---|---|
+| PC0 | 192.168.10.10 | 255.255.255.0 | VLAN 10 |
+| PC1 | 192.168.10.20 | 255.255.255.0 | VLAN 10 |
+| PC2 | 192.168.20.10 | 255.255.255.0 | VLAN 20 |
+| PC3 | 192.168.20.20 | 255.255.255.0 | VLAN 20 |
+| PC4 | 192.168.30.10 | 255.255.255.0 | VLAN 30 |
+| PC5 | 192.168.30.20 | 255.255.255.0 | VLAN 30 |
 
 ## 5. Switch Port Assignment
 
@@ -59,9 +59,9 @@ The switch ports are assigned to the VLANs as follows:
 
 The three groups (Fronk-Desk, Staff, and Coworking) are separated into different VLANs. However, inter-VLAN routing has not yet been configured, so communication between these VLANs is currently not possible.
 
-## 7. Verification Commands
+## 7. Verification
 
-The following Cisco IOS commands were used to verify the VLAN configuration:
+The VLAN configuration was verified using the following Cisco IOS commands:
 
 ```bash
 show vlan brief
@@ -73,6 +73,4 @@ The `show vlan brief` command confirms that VLANs 10, 20, and 30 are active and 
 
 ## 8. Conclusion
 
-This project demonstrates the implementation of VLANs and network segmentation using Cisco Packet Tracer. Three separate groups have been created to organize network devices and improve network management.
-
-The project provides a foundation for future network configuration and inter-VLAN routing.
+This project demonstrates VLAN configuration and network segmentation using Cisco Packet Tracer. Three separate groups have been created to organize network devices and improve network management.

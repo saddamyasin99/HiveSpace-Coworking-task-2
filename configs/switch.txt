@@ -4,7 +4,7 @@ Switch#config ter
 Enter configuration commands, one per line.  End with CNTL/Z.
 Switch(config)#
 Switch(config)#vlan 10
-Switch(config-vlan)#name Fronk-Desk
+Switch(config-vlan)#name Front-Desk
 Switch(config-vlan)#end
 
 Switch(config)#vlan 20

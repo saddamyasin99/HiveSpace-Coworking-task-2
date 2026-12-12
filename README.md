@@ -30,17 +30,14 @@ The following VLANs are configured on the switch:
 ## 4. IP Addressing Table
 
 The following table shows the IP addressing information of all six PCs.
+PC Name	IP Address	VLAN
+PC0	192.168.10.10	10 – Fronk-Desk
+PC1	192.168.10.20	10 – Fronk-Desk
+PC2	192.168.20.10	20 – Staff
+PC3	192.168.20.20	20 – Staff
+PC4	192.168.30.10	30 – Coworking
+PC5	192.168.30.20	30 – Coworking
 
-| PC Name | IP Address | Subnet Mask | Default Gateway | VLAN |
-|---|---|---|---|---|
-| PC0 | 192.168.10.10 | 255.255.255.0* | Not configured | 10 |
-| PC1 | 192.168.10.20 | 255.255.255.0* | Not configured | 10 |
-| PC2 | 192.168.20.10 | 255.255.255.0* | Not configured | 20 |
-| PC3 | 192.168.20.20 | 255.255.255.0* | Not configured | 20 |
-| PC4 | 192.168.30.10 | 255.255.255.0* | Not configured | 30 |
-| PC5 | 192.168.30.20 | 255.255.255.0* | Not configured | 30 |
-
-*Subnet masks are assumed to be /24 and must be verified against the actual PC IP configuration.*
 
 ## 5. Switch Port Assignment
 
@@ -56,7 +53,7 @@ The switch ports are assigned to VLANs as follows:
 
 ## 6. Network Segmentation
 
-The three groups (Front-Desk, Staff, and VLAN 30) are separated into different VLANs. However, inter-VLAN routing has not yet been configured, so communication between these VLANs is currently not possible.
+The three groups (Front-Desk, Staff, and coworking) are separated into different VLANs. However, inter-VLAN routing has not yet been configured, so communication between these VLANs is currently not possible.
 
 ## 7. Verification
 

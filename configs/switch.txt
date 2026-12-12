@@ -33,8 +33,5 @@ Switch#
 Switch#write
 Building configuration...
 [OK]
-uration...
-[OK]
-
 
 

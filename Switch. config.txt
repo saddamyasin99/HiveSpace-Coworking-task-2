@@ -1,0 +1,16 @@
+Switch>
+Switch>en
+Switch#config ter
+Enter configuration commands, one per line.  End with CNTL/Z.
+Switch(config)#vlan 10
+Switch(config-vlan)#name Front-Desk
+Switch(config-vlan)#exit
+Switch(config)#exit
+Switch#
+%SYS-5-CONFIG_I: Configured from console by console
+
+Switch#write
+Building configuration...
+[OK]
+Switch#
+Switch#

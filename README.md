@@ -1,62 +1,75 @@
-## 1. VLAN Configuration and Network Segmentation
+# VLAN Network Configuration Project
 
-### Overview
+## 1. Project Overview
 
-In Task 2, the HiveSpace Coworking office network was divided into three separate logical groups using Virtual Local Area Networks (VLANs). The purpose of this configuration is to organize office devices into separate networks using a single physical Cisco 2960 switch.
+This project demonstrates a basic network configuration using VLANs (Virtual Local Area Networks) in Cisco Packet Tracer.
 
-VLANs allow devices belonging to different departments or work areas to operate in separate broadcast domains. This improves network organization, reduces unnecessary broadcast traffic, and provides better network isolation.
+The network consists of one Cisco 2960 switch, one Cisco 1941 router, and six PCs. The switch is configured with three separate VLANs to divide network devices into different groups.
 
-### 2. VLAN Design
+## 2. Network Topology
 
-Three VLANs were created and configured on the switch according to the office requirements.
+The network contains the following devices:
 
-| VLAN ID | VLAN Name | Assigned Ports | Purpose |
-|---|---|---|---|
-| 10 | Front-Desk | Fa0/1 – Fa0/2 | Front desk devices |
-| 20 | Staff | Fa0/3 – Fa0/4 | Staff devices |
-| 30 | Coworking | Fa0/5 – Fa0/6 | Coworking area devices |
+- 1 Cisco 2960 Switch
+- 1 Cisco 1941 Router
+- 6 PCs (PC0 to PC5)
+- 3 VLANs (VLAN 10, VLAN 20, and VLAN 30)
 
-Each VLAN has two connected PCs. The switch access ports were configured to ensure that each device belongs to its designated VLAN.
+Each group of PCs is assigned to a separate VLAN.
 
-### 3. Switch Port Configuration
+## 3. VLAN Configuration
 
-The switch ports were configured in access mode and assigned to their respective VLANs.
+The following VLANs are configured on the switch:
 
-- FastEthernet 0/1 and 0/2 were assigned to VLAN 10.
-- FastEthernet 0/3 and 0/4 were assigned to VLAN 20.
-- FastEthernet 0/5 and 0/6 were assigned to VLAN 30.
+| VLAN ID | VLAN Name | Assigned PCs |
+|---|---|---|
+| 10 | Front-Desk | PC0, PC1 |
+| 20 | Staff | PC2, PC3 |
+| 30 | As configured on switch | PC4, PC5 |
 
-The switch configuration was verified using Cisco IOS commands, including `show vlan brief` and `show interfaces switchport`.
+## 4. IP Addressing Table
 
-### 4. Network Segmentation and Isolation
+The following table shows the IP addressing information of all six PCs.
 
-After configuring the VLANs, the office network was logically divided into three independent broadcast domains.
+| PC Name | IP Address | Subnet Mask | Default Gateway | VLAN |
+|---|---|---|---|---|
+| PC0 | 192.168.10.10 | 255.255.255.0* | Not configured | 10 |
+| PC1 | 192.168.10.20 | 255.255.255.0* | Not configured | 10 |
+| PC2 | 192.168.20.10 | 255.255.255.0* | Not configured | 20 |
+| PC3 | 192.168.20.20 | 255.255.255.0* | Not configured | 20 |
+| PC4 | 192.168.30.10 | 255.255.255.0* | Not configured | 30 |
+| PC5 | 192.168.30.20 | 255.255.255.0* | Not configured | 30 |
 
-Devices within the same VLAN can communicate with each other, while devices belonging to different VLANs remain isolated at this stage.
+*Subnet masks are assumed to be /24 and must be verified against the actual PC IP configuration.*
 
-This separation helps organize network traffic and prevents direct communication between different groups without a Layer 3 routing mechanism.
+## 5. Switch Port Assignment
 
-### 5. Inter-VLAN Routing Status
+The switch ports are assigned to VLANs as follows:
 
-Inter-VLAN routing has not been configured in Task 2.
+| Switch Port | VLAN |
+|---|---|
+| Fa0/1 | VLAN 10 |
+| Fa0/2 | VLAN 10 |
+| Fa0/3 | VLAN 20 |
+| Fa0/4 | VLAN 20 |
+| Remaining Ports | VLAN 30 |
 
-Although the switch has a trunk connection prepared for the router, no router subinterfaces or default gateways have been configured for inter-VLAN communication as part of this task.
+## 6. Network Segmentation
 
-Therefore, devices in VLAN 10, VLAN 20, and VLAN 30 cannot communicate with devices in other VLANs at this stage.
+The three groups (Front-Desk, Staff, and VLAN 30) are separated into different VLANs. However, inter-VLAN routing has not yet been configured, so communication between these VLANs is currently not possible.
 
-Inter-VLAN routing using the Router-on-a-Stick method will be implemented in Task 3.
+## 7. Verification
 
-### 6. Verification and Results
+The VLAN configuration was verified using the following Cisco IOS commands:
 
-The following commands were used to verify the switch configuration:
+```bash
+show vlan brief
+show interfaces status
+show running-config
+```
 
-- `show vlan brief` – Verified VLAN creation, names, and assigned access ports.
-- `show interfaces switchport` – Verified the switchport mode and VLAN assignment.
-- `show interfaces trunk` – Verified the trunk link configuration.
+The switchport output confirms that the assigned ports belong to their respective VLANs.
 
-The verification confirms that all three VLANs were successfully created and the access ports were assigned correctly.
+## 8. Conclusion
 
-### 7. Conclusion
-
-Task 2 successfully implements VLAN-based network segmentation for the HiveSpace Coworking office. Three separate groups have been created on a single physical switch, with their respective devices assigned to the correct VLANs.
-
+This project successfully demonstrates VLAN creation, port assignment, and network segmentation using Cisco Packet Tracer. The three groups are logically separated into different VLANs, providing a foundation for further network configuration and inter-VLAN routing.

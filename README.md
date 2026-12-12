@@ -25,7 +25,7 @@ The following VLANs are configured on the Cisco switch:
 
 | VLAN ID | VLAN Name | Assigned PCs |
 |---|---|---|
-| 10 | Fronk-Desk | PC0, PC1 |
+| 10 | Front-Desk | PC0, PC1 |
 | 20 | Staff | PC2, PC3 |
 | 30 | Coworking | PC4, PC5 |
 
@@ -48,8 +48,8 @@ The switch ports are assigned to the VLANs as follows:
 
 | Switch Port | VLAN ID | VLAN Name |
 |---|---|---|
-| Fa0/1 | 10 | Fronk-Desk |
-| Fa0/2 | 10 | Fronk-Desk |
+| Fa0/1 | 10 | Front-Desk |
+| Fa0/2 | 10 | Front-Desk |
 | Fa0/3 | 20 | Staff |
 | Fa0/4 | 20 | Staff |
 | Fa0/5 | 30 | Coworking |
@@ -57,7 +57,7 @@ The switch ports are assigned to the VLANs as follows:
 
 ## 6. Network Segmentation
 
-The three groups (Fronk-Desk, Staff, and Coworking) are separated into different VLANs. However, inter-VLAN routing has not yet been configured, so communication between these VLANs is currently not possible.
+The three groups (Front-Desk, Staff, and Coworking) are separated into different VLANs. However, inter-VLAN routing has not yet been configured, so communication between these VLANs is currently not possible.
 
 ## 7. Verification
 

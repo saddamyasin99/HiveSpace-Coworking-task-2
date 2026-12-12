@@ -25,7 +25,7 @@ The following VLANs are configured on the switch:
 |---|---|---|
 | 10 | Front-Desk | PC0, PC1 |
 | 20 | Staff | PC2, PC3 |
-| 30 | As configured on switch | PC4, PC5 |
+| 30 | Coworking | PC4, PC5 |
 
 ## 4. IP Addressing Table
 
@@ -49,7 +49,8 @@ The switch ports are assigned to VLANs as follows:
 | Fa0/2 | VLAN 10 |
 | Fa0/3 | VLAN 20 |
 | Fa0/4 | VLAN 20 |
-| Remaining Ports | VLAN 30 |
+| Fa0/5 | VLAN 30 |
+| Fa0/6 | VLAN 30 |
 
 ## 6. Network Segmentation
 

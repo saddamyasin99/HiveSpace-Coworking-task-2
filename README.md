@@ -33,14 +33,14 @@ The following VLANs are configured on the Cisco switch:
 
 The following table shows the IP addressing information for all six PCs.
 
-| PC Name | IP Address | Subnet Mask | VLAN |
+| PC Name | IP Address | Subnet Mask | Default Gateway | VLAN |
 |---|---|---|---|
-| PC0 | 192.168.10.10 | 255.255.255.0 | VLAN 10 |
-| PC1 | 192.168.10.20 | 255.255.255.0 | VLAN 10 |
-| PC2 | 192.168.20.10 | 255.255.255.0 | VLAN 20 |
-| PC3 | 192.168.20.20 | 255.255.255.0 | VLAN 20 |
-| PC4 | 192.168.30.10 | 255.255.255.0 | VLAN 30 |
-| PC5 | 192.168.30.20 | 255.255.255.0 | VLAN 30 |
+| PC0 | 192.168.10.10 | 255.255.255.0 | 192.168.10.1 | VLAN 10 |
+| PC1 | 192.168.10.20 | 255.255.255.0 | 192.168.10.1 | VLAN 10 |
+| PC2 | 192.168.20.10 | 255.255.255.0 | 192.168.20.1 | VLAN 20 |
+| PC3 | 192.168.20.20 | 255.255.255.0 | 192.168.20.1 | VLAN 20 |
+| PC4 | 192.168.30.10 | 255.255.255.0 | 192.168.30.1 | VLAN 30 |
+| PC5 | 192.168.30.20 | 255.255.255.0 | 192.168.30.1 | VLAN 30 |
 
 ## 5. Switch Port Assignment
 
